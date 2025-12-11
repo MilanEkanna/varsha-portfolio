@@ -18,7 +18,7 @@ const HeroSection = () => {
   "Worked at Integer Telecom Services...",
   "Skilled in Python...",
   "Experienced with Pandas & NumPy...",
-  "Data Visualization Using Matplotlib & Seaborn...",
+  "Data Visualization Using Matplotlib & Power BI...",
   "SQL & Data Cleaning Expertise...",
   "Insight-Driven Problem Solver...",
   "Entrepreneur & Founder of Vaishagri...",
