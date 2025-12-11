@@ -48,7 +48,7 @@ const ProjectVaishagri = () => {
                        py-2 px-6 
                        w-fit mx-auto 
                        shadow-md transition-all duration-300 hover:scale-105">
-          ✦ Vaishagri | Features & Journey
+          ✦ Vaishagri | Features
         </h2>
       </div>
 
