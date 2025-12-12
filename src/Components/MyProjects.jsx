@@ -13,7 +13,7 @@ const MyProjects = () => {
     id: 1,
     title: "Vaishagri - The Fashion Edits",
     description: "An entrepreneurial saree brand website showcasing premium handpicked collections, focused on user experience, product presentation, and brand identity.",
-    githubUrl: "https://github.com",
+    githubUrl: "https://www.vaishagri.com",
     liveUrl: "https://www.vaishagri.com",
     imageUrl: "https://res.cloudinary.com/db39f2k2p/image/upload/v1765484518/vaishagri_ss_xahasf.png"
   },
@@ -21,7 +21,7 @@ const MyProjects = () => {
     id: 2,
     title: "Population Dashboard",
     description: "A Power BI dashboard analyzing population distribution, growth trends, age-group segmentation, and demographic insights using interactive visualizations.",
-    githubUrl: "https://github.com",
+    githubUrl: "https://github.com/varshasingh24/POPULATION_DASHHBOARD.git",
     liveUrl: "https://example.com",
     imageUrl: "https://res.cloudinary.com/db39f2k2p/image/upload/v1765484722/population-dashboard_zh9nee.png"
   },
@@ -29,7 +29,7 @@ const MyProjects = () => {
     id: 3,
     title: "HR Data Analytics",
     description: "A data analytics project exploring employee distribution, salary structure, tax comparison, and retention trends through detailed dashboards and statistical insights.",
-    githubUrl: "https://github.com",
+    githubUrl: "https://github.com/varshasingh24/HR_data_visualization.git",
     liveUrl: "https://example.com",
     imageUrl: "https://res.cloudinary.com/db39f2k2p/image/upload/v1765484848/hr_data_visuali_cb6qte.png"
   },
@@ -37,7 +37,7 @@ const MyProjects = () => {
     id: 4,
     title: "IPL Data Analytics",
     description: "Interactive analytics dashboard highlighting match results, team performance, player statistics, and season trends using Power BI and Python visualizations.",
-    githubUrl: "https://github.com",
+    githubUrl: "https://github.com/varshasingh24/IPL-Data-Analysis.git",
     liveUrl: "https://example.com",
     imageUrl: "https://res.cloudinary.com/db39f2k2p/image/upload/v1765485007/ipl_xg1yrm.png"
   },
@@ -45,7 +45,7 @@ const MyProjects = () => {
     id: 5,
     title: "Amazon Product Analysis",
     description: "Data-driven analysis of Amazon products focusing on pricing trends, customer ratings, sales insights, and product competitiveness using Python and visualization libraries.",
-    githubUrl: "https://github.com",
+    githubUrl: "https://github.com/varshasingh24/Amazonstore_dashboard.git",
     liveUrl: "https://example.com",
     imageUrl: "https://res.cloudinary.com/db39f2k2p/image/upload/v1765485186/amazon_yyrzpk.png"
   },
@@ -53,7 +53,7 @@ const MyProjects = () => {
     id: 6,
     title: "MS SQL Project",
     description: "A SQL Server–based analytics project involving complex queries, joins, stored procedures, and insights generation from structured datasets for business reporting.",
-    githubUrl: "https://github.com",
+    githubUrl: "https://github.com/varshasingh24/MSSQL-Project.git",
     liveUrl: "https://example.com",
     imageUrl: "https://res.cloudinary.com/db39f2k2p/image/upload/v1765485180/mspro_jgbkxi.png"
   }
@@ -133,15 +133,9 @@ const MyProjects = () => {
                                     >
                                         GitHub
                                     </a>
-                                    <a
-                                        href={project.githubUrl}
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                        className="flex-1 bg-[#FFE1AF] text-[#452829] font-bold py-2 px-3 sm:px-4 rounded-lg  transition-colors text-center text-sm sm:text-base"
-                                    >
-                                        Detail
-                                    </a>
+                                    
                                   {project.id === 1 && (
+                                    
   <a
     href={project.liveUrl}
     target="_blank"
